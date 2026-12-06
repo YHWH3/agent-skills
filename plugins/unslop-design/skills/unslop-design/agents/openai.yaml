@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unslop design"
+  short_description: "Research-led design that doesn't look AI-made"
+policy:
+  allow_implicit_invocation: false

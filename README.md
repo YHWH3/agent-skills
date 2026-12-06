@@ -4,6 +4,8 @@
 
 A research-led design process for AI agents: study premium references, find what they have in common, match it to your real content, build with design and anti-slop writing rules combined, then critique and verify. Use it for any website, landing page, app screen or UI that should not look AI-made.
 
+It only runs when you call it by name: `/unslop-design` in Claude Code, `$unslop-design` in Codex. Agents won't start it on their own.
+
 ### Install in Claude Code
 
 One step (Claude Code 2.1.275 or later):
@@ -20,6 +22,23 @@ Or in two steps:
 ```
 
 Updates come with `/plugin marketplace update yhwh3-skills`.
+
+### Install in Codex
+
+Ask Codex to install it with the built-in installer:
+
+```
+$skill-installer install https://github.com/YHWH3/agent-skills/tree/main/plugins/unslop-design/skills/unslop-design
+```
+
+Or from a terminal, so updates are a `git pull`:
+
+```bash
+git clone https://github.com/YHWH3/agent-skills.git ~/.agents/repos/agent-skills
+ln -s ~/.agents/repos/agent-skills/plugins/unslop-design/skills/unslop-design ~/.agents/skills/unslop-design
+```
+
+Restart Codex, then type `$unslop-design` (or pick it from `/skills`).
 
 ### Install in other agents
 

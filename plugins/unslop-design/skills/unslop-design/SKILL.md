@@ -1,6 +1,7 @@
 ---
 name: unslop-design
-description: Research-led design process that stops pages looking "AI-made". Researches premium real-world references for the category, extracts what they have in common, matches those patterns to the subject's real content, then builds with design and anti-slop writing rules combined, critiques against the references and verifies across devices. Use whenever the user is building or redesigning any website, landing page, portfolio, app screen, dashboard, deck or UI, and especially when they say it looks generic, templated, cheap, "vibe coded", "AI slop", or ask for it to look premium, polished or like the best sites in its category.
+description: Research-led design process that stops pages looking "AI-made". Researches premium real-world references for the category, extracts what they have in common, matches those patterns to the subject's real content, then builds with a stack of design, motion and anti-slop writing skills, critiques against the references and verifies across devices. Run only when the user calls this skill by name (/unslop-design in Claude Code, $unslop-design in Codex); never start it on your own.
+disable-model-invocation: true
 ---
 
 # Unslop design

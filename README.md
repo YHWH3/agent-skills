@@ -32,8 +32,22 @@ codex plugin add unslop-design@yhwh3-skills
 
 Restart Codex, then type `$unslop-design` (or pick it from `/skills`). Updates come with `codex plugin marketplace upgrade`.
 
+### Install in Antigravity
+
+For all projects (Antigravity app, CLI and IDE):
+
+```bash
+git clone --depth 1 https://github.com/YHWH3/agent-skills.git /tmp/agent-skills && mkdir -p ~/.gemini/config/skills && cp -R /tmp/agent-skills/plugins/unslop-design/skills/unslop-design ~/.gemini/config/skills/ && rm -rf /tmp/agent-skills
+```
+
+For one project only, copy the same folder into that project's `.agents/skills/` instead. Then type `/unslop-design`.
+
 ### Install in other agents
 
-The skill is a plain folder with a `SKILL.md`: `plugins/unslop-design/skills/unslop-design/`. Copy it into your agent's skills folder (for Claude Code without the marketplace: `~/.claude/skills/unslop-design/`), or use any skills installer that can fetch from a GitHub repo.
+The skill is a plain folder with a `SKILL.md` (the open Agent Skills format): `plugins/unslop-design/skills/unslop-design/`. Copy it into your agent's skills folder, or use the cross-agent installer, which asks which agents to install into:
+
+```bash
+npx skills add YHWH3/agent-skills --skill unslop-design -g
+```
 
 See [plugins/unslop-design/README.md](plugins/unslop-design/README.md) for what it does.

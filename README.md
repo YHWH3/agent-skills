@@ -25,20 +25,12 @@ Updates come with `/plugin marketplace update yhwh3-skills`.
 
 ### Install in Codex
 
-Ask Codex to install it with the built-in installer:
-
-```
-$skill-installer install https://github.com/YHWH3/agent-skills/tree/main/plugins/unslop-design/skills/unslop-design
-```
-
-Or from a terminal, so updates are a `git pull`:
-
 ```bash
-git clone https://github.com/YHWH3/agent-skills.git ~/.agents/repos/agent-skills
-ln -s ~/.agents/repos/agent-skills/plugins/unslop-design/skills/unslop-design ~/.agents/skills/unslop-design
+codex plugin marketplace add YHWH3/agent-skills
+codex plugin add unslop-design@yhwh3-skills
 ```
 
-Restart Codex, then type `$unslop-design` (or pick it from `/skills`).
+Restart Codex, then type `$unslop-design` (or pick it from `/skills`). Updates come with `codex plugin marketplace upgrade`.
 
 ### Install in other agents
 

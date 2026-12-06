@@ -1,0 +1,28 @@
+# Agent skills
+
+## unslop-design
+
+A research-led design process for AI agents: study premium references, find what they have in common, match it to your real content, build with design and anti-slop writing rules combined, then critique and verify. Use it for any website, landing page, app screen or UI that should not look AI-made.
+
+### Install in Claude Code
+
+One step (Claude Code 2.1.275 or later):
+
+```
+/plugin install unslop-design --marketplace YHWH3/agent-skills
+```
+
+Or in two steps:
+
+```
+/plugin marketplace add YHWH3/agent-skills
+/plugin install unslop-design@yhwh3-skills
+```
+
+Updates come with `/plugin marketplace update yhwh3-skills`.
+
+### Install in other agents
+
+The skill is a plain folder with a `SKILL.md`: `plugins/unslop-design/skills/unslop-design/`. Copy it into your agent's skills folder (for Claude Code without the marketplace: `~/.claude/skills/unslop-design/`), or use any skills installer that can fetch from a GitHub repo.
+
+See [plugins/unslop-design/README.md](plugins/unslop-design/README.md) for what it does.

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "yhwh3-skills",
+  "description": "Skills for building things that don't look generated.",
+  "owner": { "name": "YHWH3" },
+  "plugins": [
+    {
+      "name": "unslop-design",
+      "description": "Research-led design process: study premium references, find what they share, match it to your real content, build with design and anti-slop writing rules, then verify across devices.",
+      "source": "./plugins/unslop-design",
+      "category": "design"
+    }
+  ]
+}
